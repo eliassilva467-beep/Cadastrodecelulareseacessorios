@@ -1,0 +1,115 @@
+<!DOCTYPE html>  
+<!-- Define que o documento está usando HTML5 -->
+
+<html lang="pt-br">  
+<!-- Início do documento HTML, com atributo de idioma definido como português do Brasil -->
+
+<head>  
+    <meta charset="UTF-8">  
+    <!-- Define o conjunto de caracteres do documento como UTF-8 (suporta acentos e caracteres especiais) -->
+
+    <title>Cadastro de celulares e Acessórios</title>  
+    <!-- Define o título da aba do navegador -->
+
+    <link rel="stylesheet" href="style.css">  
+    <!-- Importa o arquivo CSS externo chamado "style.css" para aplicar estilos à página -->
+</head>  
+
+<body>  
+<!-- Início do corpo da página, onde ficará o conteúdo visível -->
+
+    <h1>Cadastro de celulares e Acessórios</h1>  
+    <!-- Título principal da página -->
+    <form action="processa.php" method="POST">  
+    <!-- Início do formulário. 
+         action="processa.php" → arquivo PHP que vai receber os dados.
+         method="POST" → envia os dados de forma segura, sem aparecer na URL. -->
+
+      <label>Marca do celular</label>  
+      <!-- Rótulo para o campo da marca -->
+        <input type="text" name="marca" required><br>  
+        <!-- Campo de texto para digitar a marca. 
+             name="marca" → identificador usado no PHP.
+             required → obrigatório preencher. 
+             <br> → quebra de linha. -->
+
+        <label>Modelo</label>  
+        <!-- Rótulo para o campo modelo -->
+        <input type="text" name="modelo" required><br>  
+        <!-- Campo de texto para digitar o modelo. Obrigatório. -->
+
+        <label>Tipo de Acessórios</label>  
+        <!-- Rótulo para acessórios -->
+        <input type="text" name="acessórios" required><br>  
+        <!-- Campo de texto para acessórios. Obrigatório. -->
+
+        <label>Cor</label>  
+        <!-- Rótulo para cor -->
+        <input type="text" name="Cor"><br>  
+        <!-- Campo de texto para a cor. Não obrigatório. -->
+
+        <label>Armazenamento (GB)</label>  
+        <!-- Rótulo para armazenamento -->
+        <input type="number" name="armazenamento"><br>  
+        <!-- Campo numérico para capacidade de armazenamento -->
+
+        <label>Memoria Ram</label>  
+        <!-- Rótulo para memória RAM -->
+        <input type="number" name="ram"><br>  
+        <!-- Campo numérico para RAM -->
+
+        <label>Sistema Operacional</label>  
+        <!-- Rótulo para sistema -->
+        <input type="text" name="Sistema"><br>  
+        <!-- Campo de texto para sistema operacional -->
+
+        <label>Conectividade</label>  
+        <!-- Rótulo para conectividade -->
+        <input type="text" name="Conectividade"><br>  
+        <!-- Campo de texto para conectividade -->
+
+        <label>Preço (R$)</label>  
+        <!-- Rótulo para preço -->
+        <input type="Number" step="0.01" name="preco"><br>  
+        <!-- Campo numérico que aceita decimais (step="0.01"), para o preço -->
+
+        <label>Data de Lançamento</label>  
+        <!-- Rótulo para data -->
+        <input type="date" name="Lancamento"><br>  
+        <!-- Campo de seleção de data -->
+
+        <label>Fabricante</label>  
+        <!-- Rótulo para fabricante -->
+        <input type="text" name="Fabricante"><br>  
+        <!-- Campo de texto para fabricante -->
+
+        <label>Tipo de Tela</label>  
+        <!-- Rótulo para tipo de tela -->
+        <input type="text" name="tela"><br>  
+        <!-- Campo de texto para tela -->
+
+        <label>Resolução da Câmera (MP)</label>  
+        <!-- Rótulo para câmera -->
+        <input type="number" name="camera"><br>  
+        <!-- Campo numérico para resolução da câmera -->
+
+        <label>Tipo de Carregador</label>  
+        <!-- Rótulo para carregador -->
+        <input type="text" name="carregador"><br>  
+        <!-- Campo de texto para tipo de carregador -->
+
+        <label>Observações</label>  
+        <!-- Rótulo para observações -->
+        <textarea name="obervacoes"></textarea><br>  
+        <!-- Área de texto maior para escrever observações -->
+
+        <input type="submit" value="Cadastrar" >  
+       <!-- Botão de envio do formulário com o texto "Cadastrar" -->
+    </form>  
+    <!-- Fim do formulário -->
+    
+</body>  
+<!-- Fim do corpo da página -->
+
+</html>  
+<!-- Fim do documento HTML -->

@@ -1,0 +1,85 @@
+body { /* Estiliza o corpo da página */
+    font-family: 'bookman old style', serif; /* Define a fonte padrão da página como 'Bookman Old Style', e se não tiver, usa qualquer fonte com serifa */
+    background-color: #472da5;       /* Define a cor de fundo da página (um roxo azulado) */
+    padding: 10px;                   /* Cria um espaço interno de 20px em toda a página */
+}
+
+/* Definição da animação "surgir" */
+@keyframes fadeInUp { 
+  from {
+    opacity: 0; /* Começa totalmente transparente */
+    transform: translateY(25px); /* Começa 20px abaixo da posição final */
+  }
+  to {
+    opacity: 1; /* Termina totalmente visível */
+    transform: translateY(0); /* Termina na posição original */
+  }
+}
+
+/* Definição da animação "pular" suavemente */
+@keyframes bounce {
+  50%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px); /* Move levemente para cima na metade da animação */
+  }
+}
+
+/* Aplicação das animações ao título */
+h1 { color: #dcb0f7;                  /* Define a cor do título <h1> como roxo escuro */
+    text-align: center;             /* Centraliza o texto do título na página */
+    margin-bottom: 10px;            /* Adiciona um espaço abaixo do título */
+    font-family: 'bookman old style', serif; /* Define a fonte do título como 'Bookman Old Style', e se não tiver, usa qualquer fonte com serifa */
+  /* ... estilos existentes ... */
+  animation: 
+    fadeInUp 1.5s ease-out forwards, /* Animação de surgir, leva 1.5s, suave e mantém o estado final */
+    bounce 2s infinite ease-in-out 1.6s; /* Animação de pular, leva 2s, infinita, suave e começa 1.6s depois */
+}
+
+
+form { /* Estiliza o formulário */
+    background: #a398d8;             /* Define a cor de fundo do formulário (cinza claro) */
+    padding: 15px;                   /* Cria espaço interno dentro do formulário */
+    border-radius: 20px;              /* Arredonda levemente os cantos do formulário */
+}
+
+label { /* Estiliza todos os elementos <label> */
+    display: block;                  /* Faz com que cada label ocupe a largura inteira (em vez de ficar na mesma linha) */
+    margin-bottom: 5px;             /* Adiciona espaço abaixo de cada label */
+    font-weight: bold;               /* Deixa o texto do label em negrito */
+}
+
+input, textarea { /* Estiliza todos os campos de entrada e áreas de texto */
+    width: 99%;                     /* Faz os inputs e textareas ocuparem 100% da largura do formulário */
+    padding: 10px;                   /* Cria espaço interno dentro dos campos */
+    margin-top: 2px;                 /* Adiciona um pequeno espaço acima dos campos */
+    margin-bottom: 2px;            /* Adiciona espaço abaixo dos campos */
+    border: 2px solid #972fc3;         /* Adiciona uma borda cinza clara ao redor dos campos */
+    border-radius: 10px;              /* Arredonda levemente os cantos dos campos */
+    font-size: 16px;                 /* Define o tamanho da fonte dos campos como 16px */
+    resize: vertical;               /* Permite que o usuário redimensione verticalmente os textareas */
+    font-family: 'Trebuchet MS',  sans-serif; /* Define a fonte dos campos como 'Trebuchet MS', e se não tiver, usa qualquer fonte sem serifa */
+}
+
+input[type="submit"]{ /* Estiliza especificamente o botão de enviar */
+    background: #472da5;             /* Define a cor de fundo do botão de enviar (roxo escuro) */
+    color: #fff;                     /* Define a cor do texto do botão como branco */
+    border: none;                    /* Remove a borda padrão do botão */
+    margin-top: 15px auto;                /* Adiciona espaço acima do botão */
+    padding: 10px 250px;                   /* Cria espaço interno no botão */
+    cursor: pointer;                 /* Muda o cursor para uma mãozinha ao passar sobre o botão */
+    font-size: 18px;                 /* Define o tamanho da fonte do botão como 18px */
+    border-right: 10px;              /* Arredonda levemente os cantos do botão */
+    font-family: 'Trebuchet MS',  sans-serif; /* Define a fonte do botão como 'Trebuchet MS', e se não tiver, usa qualquer fonte sem serifa */
+    width: auto; /* Adicione as duas propriedades abaixo para centralizar */
+    display: block; /* Torna o botão um elemento de bloco */
+     margin-left: auto; /* Centraliza o botão horizontalmente */
+     margin-right: auto; /* Centraliza o botão horizontalmente */
+     
+}
+input[type="submit"]:hover {
+  background-color: #990ed4; /* Cor de fundo ao passar o mouse */
+    cursor: pointer;
+    transition: background-color 0.9s ease; /* Transição suave para a mudança de cor */
+}
